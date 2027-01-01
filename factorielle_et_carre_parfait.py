@@ -9,17 +9,11 @@ print(factorielle(5))
 
 def est_carre_parfait(nombre):
    i = 0
-
    while i * i <= nombre:
-
       if i * i == nombre:
             return True
-
       i += 1
-
    return False
-
-
 print(est_carre_parfait(49))
 print(est_carre_parfait(30))
 
